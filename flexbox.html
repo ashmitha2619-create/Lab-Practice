@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Free Arrangement</title>
+    <link rel="stylesheet" href="flexbox.css">
+  </head>
+  
+  <body>
+
+    <h1>Flexbox: Freely Arranged Items</h1>
+
+    <!-- 1. Items scattered across the main axis -->
+    <h2>1. Scattered: start, center, end using margin auto</h2>
+    <div class="row scatter">
+      <div class="box">Left</div>
+      <div class="box push-right">Pushed Right</div>
+      <div class="box">Far Right</div>
+    </div>
+
+    <!-- 2. Each item aligned differently on the cross axis -->
+    <h2>2. Each item at a different vertical position</h2>
+    <div class="row tall-row">
+      <div class="box top">Top</div>
+      <div class="box middle">Middle</div>
+      <div class="box bottom">Bottom</div>
+      <div class="box stretch">Stretch</div>
+    </div>
+
+    <!-- 3. Reordering without changing the HTML -->
+    <h2>3. Reordered: HTML order is 1, 2, 3, 4</h2>
+    <div class="row">
+      <div class="box o4">1 (shows 4th)</div>
+      <div class="box o1">2 (shows 1st)</div>
+      <div class="box o3">3 (shows 3rd)</div>
+      <div class="box o2">4 (shows 2nd)</div>
+    </div>
+
+    <!-- 4. Free wrapping with mixed sizes -->
+    <h2>4. Mixed sizes that wrap freely</h2>
+    <div class="row free-wrap">
+      <div class="box w100">100</div>
+      <div class="box w250">250</div>
+      <div class="box w150">150</div>
+      <div class="box w300">300</div>
+      <div class="box w120">120</div>
+      <div class="box w200">200</div>
+      <div class="box grow">grows to fill the line</div>
+    </div>
+
+    <!-- 5. Nested flex: row inside column inside row -->
+    <h2>5. Nested flex layout</h2>
+    <div class="page">
+      <header class="p-header">Header</header>
+      <div class="p-body">
+        <nav class="p-nav">Nav</nav>
+        <main class="p-main">
+          <div class="card">Card A</div>
+          <div class="card">Card B</div>
+          <div class="card">Card C</div>
+        </main>
+        <aside class="p-aside">Aside</aside>
+      </div>
+      <footer class="p-footer">Footer</footer>
+    </div>
+
+    <!-- 6. Holy grail with free order -->
+    <h2>6. Column direction with free alignment</h2>
+    <div class="column-free">
+      <div class="box">Item 1</div>
+      <div class="box self-center">Item 2 (centered)</div>
+      <div class="box self-end">Item 3 (right)</div>
+    </div>
+
+  </body>
+</html>

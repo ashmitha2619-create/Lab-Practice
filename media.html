@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media and Embedded Content</title>
+    <link rel="stylesheet" href="media.css">
+    </head>
+    <body>
+    <h1>Media and Embedded Content</h1>
+
+    <section>
+        <h2>1. Image</h2>
+        <img src="campus.jpg" alt="KL University campus" width="600" height="400" loading="lazy">
+    </section>
+
+    <section>
+        <h2>2. Responsive image (picture and source)</h2>
+        <picture>
+        <source media="(min-width: 1000px)" srcset="large.jpg">
+        <source media="(min-width: 600px)" srcset="medium.jpg">
+        <img src="small.jpg" alt="Responsive campus image">
+        </picture>
+    </section>
+
+    <section>
+        <h2>3. Picture with image formats</h2>
+        <picture>
+        <source srcset="photo.webp" type="image/webp">
+        <source srcset="photo.jpg" type="image/jpeg">
+        <img src="photo.jpg" alt="Photo in best supported format">
+        </picture>
+    </section>
+
+    <section>
+        <h2>4. Audio</h2>
+        <audio controls preload="metadata">
+        <source src="song.mp3" type="audio/mpeg">
+        <source src="song.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <section>
+        <h2>5. Video with poster and subtitles</h2>
+        <video width="640" height="360" controls poster="thumbnail.jpg" preload="auto">
+        <source src="lecture.mp4" type="video/mp4">
+        <source src="lecture.webm" type="video/webm">
+        <track src="subs_en.vtt" kind="subtitles" srclang="en" label="English" default>
+        Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <section>
+        <h2>6. Autoplay, muted, loop</h2>
+        <video src="promo.mp4" width="400" autoplay muted loop playsinline></video>
+    </section>
+    </body>
+</html>
