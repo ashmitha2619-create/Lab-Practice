@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+    <html>
+    <head>
+        <title>Bank Account</title>
+    </head>
+
+    <body>
+
+    <script>
+    function createAccount() {
+        let balance = 1000;
+
+        return {
+            deposit(amount) {
+                if (amount > 0) {
+                    balance += amount;
+                }
+            },
+
+            getBalance() {
+                return balance;
+            }
+        };
+    }
+
+    const account = createAccount();
+
+    account.deposit(500);
+
+    console.log(account.getBalance());
+
+    document.write("Balance: " + account.getBalance());
+
+    window.alert("successful!");
+    </script>
+
+    </body>
+</html>
