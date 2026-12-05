@@ -1,7 +1,31 @@
 <!DOCTYPE html>
 <html>
+    <head>
+ 
+    </head>
     <body>
         <script>
+        let x = 0;
+        document.writeln(x++);
+        document.writeln(++x);
+        document.writeln("9" + 2);
+        document.writeln("7" - 3);
+        document.writeln(8 % 3);
+
+        let amount = "100";
+        if(amount == 100){
+            document.writeln("matches");
+        }
+
+        let age = 20;
+        if(age < 18){
+            document.writeln("age is below 18");
+        }
+        else{
+            document.writeln("age is above 18");
+        }
+
+
         let value = 100;
         document.writeln(typeof value); 
 
@@ -60,6 +84,25 @@
         const re = addition();
         re();
         re();
+
+        let num = 2;
+        switch (num) {
+            case 1:
+                document.writeln("charitha");
+                break;
+            case 2:
+                document.writeln("Ashmitha");
+                break;    
+            case 3:
+                document.writeln("chaya priya");
+                break;
+            default:
+                document.writeln("nobody");
+        }
+
+        let temp = 28;
+        let msg = temp > 30 ? "hot day" : "pleasent day";
+        document.writeln(msg);
 
         </script>
     </body>
