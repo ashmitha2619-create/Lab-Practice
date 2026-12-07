@@ -104,6 +104,28 @@
         let msg = temp > 30 ? "hot day" : "pleasent day";
         document.writeln(msg);
 
+        let colors = [ "green" , "yellow" , "red"];
+        for(const color of colors){
+            document.writeln(color);
+        }
+
+        let result = {id:33499,name:"ashmitha",marks:9.47};
+        for(const key in result ){
+            document.writeln( key , result[key]);
+        }
+
+        let companies = ["ferrari","buggati","porsche"];
+        for(const i of companies){
+            document.writeln(i);
+        }
+
+        for(let i = 1; i <= 5;i++){
+            for(let j = i;j <= 5;i++){
+                console.log(i);
+            }
+        }
+
+     
         </script>
     </body>
 </html>
