@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            let fruits = ["apple","grapes","mango"];
+            document.writeln(fruits[0]);
+            document.writeln(fruits[2]);
+
+            fruits.push("watermelon");
+            document.writeln(fruits[3]);
+            fruits.pop("grapes");
+            document.writeln(fruits[1]);
+
+            let students = [
+                {name:"John", marks:85},
+                {name:"Alice", marks:92},
+                {name:"David", marks:75}
+            ];
+            let toppers = students.filter(
+                student => student.marks >= 80
+            );
+            document.writeln(toppers);
+            console.log(toppers);
+
+
+            let names = students.map( i => i.name);
+            document.writeln(names);
+            console.log(names);
+
+            let updated = students.map(stu => ({
+                ...stu,
+                marks:stu.marks+5
+            })
+
+            );
+            document.writeln(updated);
+            console.log(updated);
+
+            let marks = [85,90,99];
+            let total = marks.reduce(
+                (sum,mark) => sum+mark,
+                0
+            );
+            let average = marks.reduce(
+                (sum,mark) => sum+mark,
+                0
+            )/marks.length;
+            document.writeln(total);
+            document.writeln(average);
+            
+
+
+        </script>
+    </body>
+</html>
